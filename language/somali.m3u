@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="JubbalandTV.so@SD" tvg-logo="https://i.imgur.com/SEgEYjV.png" group-title="Somali",Jubbaland TV (1080p)
+https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8
+#EXTINF:-1 tvg-id="SBNTVInternational.us@SD" tvg-logo="https://i.imgur.com/NJu6oYB.png" group-title="Somali",SBN TV International (720p)
+https://watch.sardius.media/channels/Ea867F3e1F56B06/site_09a4778E89/live.m3u8
